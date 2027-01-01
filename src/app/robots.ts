@@ -32,6 +32,5 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
       },
     ],
-    sitemap: "https://msg2ai.xyz/sitemap.xml",
   };
 }
