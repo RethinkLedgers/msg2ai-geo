@@ -8,7 +8,7 @@ export default function Header() {
           msg2ai
         </Link>
         <div className="hidden items-center gap-8 md:flex">
-          <Link href="/hotels" className="text-sm font-medium text-foreground hover:text-primary">
+          <Link href="https://www.ai-ambassador.xyz/hotels" className="text-sm font-medium text-foreground hover:text-primary">
             Hotels
           </Link>
           <Link href="/vacation-rentals" className="text-sm font-medium text-foreground hover:text-primary">
