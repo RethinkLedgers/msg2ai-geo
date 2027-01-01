@@ -16,7 +16,7 @@ export default function Footer() {
           <div>
             <h4 className="mb-3 text-sm font-semibold text-foreground">Solutions</h4>
             <ul className="space-y-2 text-sm text-zinc-600">
-              <li><Link href="/hotels" className="hover:text-primary">Hotels</Link></li>
+              <li><Link href="https://www.ai-ambassador.xyz/hotels" className="hover:text-primary">Hotels</Link></li>
               <li><Link href="/vacation-rentals" className="hover:text-primary">Vacation Rentals</Link></li>
               <li><Link href="/events" className="hover:text-primary">Events &amp; Conferences</Link></li>
             </ul>

@@ -23,7 +23,7 @@ const verticals = [
     title: "Hotels",
     description:
       "Automate concierge services, room service requests, and guest inquiries 24/7. International guests communicate in their native language.",
-    href: "/hotels",
+    href: "https://www.ai-ambassador.xyz/hotels",
     stat: "35% increase in guest satisfaction",
   },
   {
